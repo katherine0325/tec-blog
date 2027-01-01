@@ -2,14 +2,13 @@
   <div class="article-line">
     <div class="number">{{number}}</div>
     <div class="title">{{title}}</div>
-    <div class="date">{{date}}</div>
   </div>
 </template>
 
 <script>
 export default {
   name: 'ArticleLine',
-  props: ['number', 'title', 'date'],
+  props: ['number', 'title'],
   data () {
     return {
 
@@ -24,7 +23,7 @@ export default {
   padding: 30px 15px;
   border-bottom: 1px solid #f5f5f5;
   display: grid;
-  grid-template-columns: 50px auto 100px;
+  grid-template-columns: 50px auto;
   align-items: center;
 }
 .number {
@@ -42,11 +41,5 @@ export default {
   line-height: 1.2;
   color: #444;
   font-size: 16px;
-}
-.date {
-  font-size: 13px;
-  font-weight: 500;
-  color: #87878a;
-  line-height: 1.2;
 }
 </style>
